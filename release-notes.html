@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preview release notes — StickBridge</title>
+  <meta name="description" content="What is included in the StickBridge 0.1.0-preview.1 Windows installer, known limitations, and Mac development status.">
+  <meta name="theme-color" content="#0a0d14"><meta name="color-scheme" content="dark">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/site.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap"><a class="brand" href="./index.html"><svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg><span>StickBridge</span></a><nav aria-label="Main navigation"><a href="./index.html#download">Download</a><a href="./requirements.html">Requirements</a></nav></header>
+  <main id="main" class="document wrap" tabindex="-1">
+    <a class="back-link" href="./index.html">← Back to downloads</a>
+    <p class="document-version">0.1.0-preview.1 · Windows 11 x64</p>
+    <h1>Preview release notes.</h1>
+    <p class="document-lead">The first Windows preview is packaged as a setup installer. It remains unsigned and has not been tested on real Windows hardware.</p>
+    <p class="release-status" role="status" data-release-status data-state="loading">Checking release availability…</p>
+    <h2>In this release</h2>
+    <ul><li>A Windows setup executable: <code>StickBridge-Setup-Windows-x64.exe</code>.</li><li>Desktop and Start menu shortcuts, plus an uninstaller.</li><li>The app’s .NET runtime is included.</li><li>A graphical prerequisite flow for WSL 2, usbipd-win and a private Ubuntu environment. Administrator access, internet and possibly a Windows reboot are still required.</li><li>Individual-file copying to and from ext2 USB drives, starting with a read-only mount. Writing is explicit; copying verifies data, avoids overwriting existing destination files and preserves originals.</li></ul>
+    <h2>Known limitations</h2>
+    <ul><li>No end-to-end verification on a real Windows PC or physical USB drive.</li><li>No guarantee of support for a particular drive, enclosure, adapter or computer.</li><li>No recursive folder copying.</li><li>The unsigned installer may trigger Windows security warnings.</li><li>Installer completion does not bypass or prove that all Linux and USB prerequisites are satisfied.</li></ul>
+    <div class="document-notice">Use a backed-up test drive and noncritical files. A verified installer checksum only confirms the downloaded file matches the release; it does not validate the transfer engine.</div>
+    <h2>Mac is in development</h2>
+    <p>The Mac version does not provide working file transfer. A Mac installer is not offered.</p>
+    <h2>Setup information</h2>
+    <p>Read the <a href="./requirements.html">full Windows requirements</a> before opening setup.</p>
+  </main>
+  <footer class="site-footer wrap"><span class="footer-brand">StickBridge</span><nav aria-label="Release information"><a href="./index.html">Downloads</a><a href="./requirements.html">Requirements</a></nav><span class="footer-status">Windows preview · Mac in development</span></footer>
+</body>
+</html>

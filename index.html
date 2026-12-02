@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="description" content="Get release information for StickBridge, an unsigned Windows 11 x64 preview for ext2 USB file transfers. Mac is in development.">
+  <meta name="theme-color" content="#0a0d14">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StickBridge — ext2 USB files on Windows">
+  <meta property="og:description" content="Windows preview download, setup requirements and release notes. Mac is in development.">
+  <meta name="twitter:card" content="summary">
+  <title>StickBridge — ext2 USB files on Windows</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/site.mjs"></script>
+</head>
+<body>
+  <!-- Compact utility surface. Palette: blue-black-cornflower. Typeface: Manrope. No product mock or marketing effects. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./index.html" aria-label="StickBridge home">
+      <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg>
+      <span>StickBridge</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#install">Installation</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title" data-enter>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-mark" aria-hidden="true"></span>Windows preview</p>
+        <h1 id="hero-title">ext2 USB files.<br><span class="muted-heading">On Windows.</span></h1>
+        <p class="hero-lead">StickBridge is a Windows preview for copying individual files between your PC and an ext2-formatted USB drive.</p>
+        <div class="scope-notes">
+          <p><span>Read-only to start.</span> Writing is an explicit choice.</p>
+          <p><span>Copy, not move.</span> Originals stay in place.</p>
+        </div>
+        <p class="hero-footnote">For testing with backed-up files. Device support is not guaranteed.</p>
+      </div>
+      <div class="download-panel" id="download" aria-labelledby="windows-title">
+        <div class="panel-heading">
+          <span class="section-label">Desktop download</span>
+          <span class="preview-tag">Preview</span>
+        </div>
+        <h2 id="windows-title">Windows 11</h2>
+        <p class="platform-meta">64-bit (x64) <span aria-hidden="true">·</span> Setup installer</p>
+        <div class="download-action">
+          <a class="download-button" id="windows-download" role="link" aria-disabled="true" tabindex="-1" aria-describedby="release-status preview-notice prerequisite-summary">
+            <span data-download-label>Windows download pending</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>
+          </a>
+          <p class="release-status" id="release-status" role="status" aria-live="polite" data-release-status data-state="loading">Checking release availability…</p>
+          <noscript><p class="release-status">JavaScript is needed to confirm release availability. The download stays disabled.</p></noscript>
+        </div>
+        <div class="preview-notice" id="preview-notice">
+          <p><strong>Unsigned preview</strong></p>
+          <p>Not yet tested on real Windows hardware. Windows may show a security warning.</p>
+        </div>
+        <p class="prerequisite-summary" id="prerequisite-summary">Requires administrator access, internet, WSL 2, usbipd-win and a private Ubuntu environment. Graphical prerequisite setup and a reboot may be needed.</p>
+        <a class="panel-link" href="./requirements.html">Read full requirements <span aria-hidden="true">↗</span></a>
+        <details class="installer-details" id="installer-details" hidden>
+          <summary>Installer details</summary>
+          <dl>
+            <div><dt>Version</dt><dd data-release-version></dd></div>
+            <div><dt>File</dt><dd data-release-filename></dd></div>
+            <div><dt>Size</dt><dd data-release-size></dd></div>
+            <div><dt>Published</dt><dd data-release-date></dd></div>
+            <div class="checksum"><dt>SHA-256</dt><dd><code data-release-sha256></code></dd></div>
+          </dl>
+          <p>Match the checksum before running setup. A matching checksum confirms file integrity, not hardware compatibility or safety.</p>
+        </details>
+      </div>
+    </section>
+    <div class="mac-row wrap" id="mac-status" aria-labelledby="mac-title">
+      <div class="mac-label"><h2 id="mac-title">For Mac</h2><span class="development-tag">In development</span></div>
+      <p>This preview cannot be used for Mac file transfers. No Mac download is available.</p>
+    </div>
+    <section class="information-section wrap" id="install" aria-labelledby="install-title">
+      <div class="section-intro">
+        <p class="section-label">Installation</p>
+        <h2 id="install-title">Your first transfer.</h2>
+        <p>Use a backed-up test drive first. Setup does not bypass missing prerequisites.</p>
+      </div>
+      <ol class="install-steps">
+        <li><span class="step-number" aria-hidden="true">01</span><div><h3>Run the Windows installer</h3><p>Download setup and review the preview warning before granting administrator access.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">02</span><div><h3>Complete the prerequisites</h3><p>Follow the graphical setup for WSL 2, usbipd-win and the private Ubuntu environment. Restart Windows if prompted.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">03</span><div><h3>Connect, inspect, then copy</h3><p>Connect your ext2 USB drive and start read-only. Copy individual files; enable writing explicitly only when you need it.</p></div></li>
+      </ol>
+    </section>
+    <section class="information-section faq-section wrap" id="questions" aria-labelledby="questions-title">
+      <div class="section-intro"><p class="section-label">Before you download</p><h2 id="questions-title">Common questions.</h2></div>
+      <dl class="faq-list">
+        <div><dt>Windows or Mac?</dt><dd>The preview targets Windows 11 x64. A Mac version is in development, but it cannot transfer files yet and has no download here.</dd></div>
+        <div><dt>Does setup include everything?</dt><dd>No. Administrator access and internet are required, and the WSL 2, usbipd-win and private Ubuntu prerequisites must be satisfied. A reboot may be needed.</dd></div>
+        <div><dt>Can I copy a whole folder?</dt><dd>Not in this preview. It copies individual files only, checks the copied data, and does not overwrite existing destination files or remove originals.</dd></div>
+        <div><dt>Will it work with my USB drive?</dt><dd>Compatibility is not guaranteed. This preview has not been tested on real Windows hardware. Keep backups and test with noncritical files before relying on a transfer.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <span class="footer-brand">StickBridge</span>
+    <nav aria-label="Release information"><a href="./release-notes.html">Release notes</a><a href="./requirements.html">Requirements</a></nav>
+    <span class="footer-status">Windows preview · Mac in development</span>
+  </footer>
+</body>
+</html>

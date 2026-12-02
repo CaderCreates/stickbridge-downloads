@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "windows": {
+    "version": "0.1.0-preview.1",
+    "status": "published",
+    "filename": "StickBridge-Setup-Windows-x64.exe",
+    "url": "https://github.com/CaderCreates/stickbridge-downloads/releases/download/v0.1.0-preview.1/StickBridge-Setup-Windows-x64.exe",
+    "sizeBytes": 33105179,
+    "sha256": "eb1ace883641fca1ae6138d49ecb573fa22bf4cbc49858aac9e9c2927b717daf",
+    "publishedAt": "2026-12-02T02:14:32Z",
+    "artifactVerified": true
+  },
+  "mac": {
+    "status": "in-development",
+    "downloadUrl": null
+  }
+}

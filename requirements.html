@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows requirements — StickBridge</title>
+  <meta name="description" content="Requirements and safety limits for the StickBridge Windows 11 x64 preview. Administrator access, internet and Linux prerequisites are required.">
+  <meta name="theme-color" content="#0a0d14"><meta name="color-scheme" content="dark">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap"><a class="brand" href="./index.html"><svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg><span>StickBridge</span></a><nav aria-label="Main navigation"><a href="./index.html#download">Download</a><a href="./release-notes.html">Release notes</a></nav></header>
+  <main id="main" class="document wrap" tabindex="-1">
+    <a class="back-link" href="./index.html">← Back to downloads</a>
+    <h1>Windows requirements.</h1>
+    <p class="document-lead">StickBridge is an unsigned Windows 11 x64 preview for individual file transfers to and from ext2-formatted USB drives.</p>
+    <div class="document-notice"><strong>Not yet tested on real Windows hardware.</strong> Installer packaging and file checks do not establish runtime reliability, USB compatibility or data safety. Use a backed-up test drive with noncritical files.</div>
+    <dl class="requirements-list">
+      <div><dt>Operating system</dt><dd>Windows 11 on a 64-bit x64 PC. Other Windows versions and Windows on ARM are not supported targets for this preview.</dd></div>
+      <div><dt>Permissions</dt><dd>Administrator access is required. On a managed work PC, ask your IT administrator before installing or enabling Windows features.</dd></div>
+      <div><dt>Internet</dt><dd>Required for prerequisite setup and downloads.</dd></div>
+      <div><dt>Linux components</dt><dd>WSL 2, usbipd-win and StickBridge’s private Ubuntu environment must be available. Hardware virtualization must be supported and enabled. The graphical prerequisite flow may need additional installation and a Windows reboot; missing USB-storage or ext2 kernel support can prevent use.</dd></div>
+      <div><dt>USB drive</dt><dd>A clean ext2-formatted USB drive with a genuine, unique device serial. Dirty, encrypted, journaled or ambiguous devices are refused. Support for a particular drive, enclosure, adapter or PC is not guaranteed.</dd></div>
+      <div><dt>Windows files</dt><dd>Copy to or from ordinary local folders on a fixed NTFS drive. Network paths, cloud placeholders, symlinks and junctions are not supported.</dd></div>
+      <div><dt>Runtime</dt><dd>The Windows installer includes the app’s .NET runtime. This does not remove the WSL 2, USB or Ubuntu requirements.</dd></div>
+    </dl>
+    <h2>Before opening setup</h2>
+    <p>The installer is unsigned, so Windows may display an unknown-publisher or security warning. Review the download source and checksum, and follow your organization’s policy. Do not disable security software to make the preview run.</p>
+    <p>Installing the app does not bypass missing prerequisites, device restrictions or administrator permissions. Stop if a setup step fails; do not assume that a successful installation means the USB transfer path is ready.</p>
+    <h2>File transfer limits</h2>
+    <ul><li>Individual files only. Recursive copying of folders is not included.</li><li>Drives are initially mounted read-only. Writing requires an explicit choice.</li><li>Copies are verified and existing destination files are not overwritten.</li><li>Source files are preserved. This is copying, not moving.</li></ul>
+    <p>These are the preview’s intended safeguards, not a guarantee against data loss. Keep a separate backup and confirm important copies before relying on them.</p>
+    <h2>Mac status</h2>
+    <p>The Mac version is in development. There is no working Mac file-transfer release and no Mac download on this site.</p>
+  </main>
+  <footer class="site-footer wrap"><span class="footer-brand">StickBridge</span><nav aria-label="Release information"><a href="./index.html">Downloads</a><a href="./release-notes.html">Release notes</a></nav><span class="footer-status">Windows preview · Mac in development</span></footer>
+</body>
+</html>
