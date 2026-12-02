@@ -16,14 +16,19 @@
     <p class="document-version">0.1.0-preview.1 · Windows 11 x64</p>
     <h1>Preview release notes.</h1>
     <p class="document-lead">The first Windows preview is packaged as a setup installer. It remains unsigned and has not been tested on real Windows hardware.</p>
-    <p class="release-status" role="status" data-release-status data-state="loading">Checking release availability…</p>
+    <p class="release-status" role="status" data-release-status data-state="loading" hidden>Checking release availability…</p>
+    <noscript><p class="release-status">JavaScript is disabled. Release availability cannot be checked here; the requirements and notes below remain readable.</p></noscript>
     <h2>In this release</h2>
     <ul><li>A Windows setup executable: <code>StickBridge-Setup-Windows-x64.exe</code>.</li><li>Desktop and Start menu shortcuts, plus an uninstaller.</li><li>The app’s .NET runtime is included.</li><li>A graphical prerequisite flow for WSL 2, usbipd-win and a private Ubuntu environment. Administrator access, internet and possibly a Windows reboot are still required.</li><li>Individual-file copying to and from ext2 USB drives, starting with a read-only mount. Writing is explicit; copying verifies data, avoids overwriting existing destination files and preserves originals.</li></ul>
-    <h2>Known limitations</h2>
+    <h2 id="known-issues">Known issues</h2>
+    <p>Code review identified the following input-dependent problems in this preview. They have not been reproduced on Windows hardware or fixed in the published installer. This is an evaluation build, not ready for worker use.</p>
+    <ul><li><strong>Connection and disconnect:</strong> USB devices with lowercase or mixed-case serial numbers can attach but fail identification, leaving normal disconnect blocked.</li><li><strong>Export filenames:</strong> Some valid Linux filenames, including names with a colon or Windows-reserved names, are rejected before you can choose a replacement Windows filename.</li><li><strong>Write-state recovery:</strong> If saving the session state fails after writing is enabled, normal release may remain blocked.</li></ul>
+    <p>If the app cannot confirm disconnect, keep the USB connected and ask the owner for help. Do not bypass the identity checks or pull the drive out during a write.</p>
+    <h2>Other limitations</h2>
     <ul><li>No end-to-end verification on a real Windows PC or physical USB drive.</li><li>No guarantee of support for a particular drive, enclosure, adapter or computer.</li><li>No recursive folder copying.</li><li>The unsigned installer may trigger Windows security warnings.</li><li>Installer completion does not bypass or prove that all Linux and USB prerequisites are satisfied.</li></ul>
     <div class="document-notice">Use a backed-up test drive and noncritical files. A verified installer checksum only confirms the downloaded file matches the release; it does not validate the transfer engine.</div>
     <h2>Mac is in development</h2>
-    <p>The Mac version does not provide working file transfer. A Mac installer is not offered.</p>
+    <p>The native Mac version is in development. Physical USB validation and trusted signing are incomplete, so no public Mac installer is offered.</p>
     <h2>Setup information</h2>
     <p>Read the <a href="./requirements.html">full Windows requirements</a> before opening setup.</p>
   </main>

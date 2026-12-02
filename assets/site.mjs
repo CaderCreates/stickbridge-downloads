@@ -25,9 +25,12 @@ function text(selector, value) {
 }
 
 async function loadRelease() {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 10000);
+  for (const node of statusNodes) node.hidden = false;
   try {
     // Only this local metadata is fetched. The installer is never prefetched or requested automatically.
-    const response = await fetch(new URL('../release.json', import.meta.url), { cache: 'no-store', credentials: 'omit' });
+    const response = await fetch(new URL('../release.json', import.meta.url), { cache: 'no-store', credentials: 'omit', signal: controller.signal });
     if (!response.ok) throw new Error('Release metadata unavailable');
     const state = getReleaseState(await response.json());
     if (!state.enabled) {
@@ -58,6 +61,8 @@ async function loadRelease() {
     if (details) details.hidden = false;
   } catch {
     showUnavailable('unavailable', 'Release information could not be loaded. Download is unavailable; reload this page to try again.');
+  } finally {
+    clearTimeout(timeout);
   }
 }
 
