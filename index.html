@@ -1,20 +1,20 @@
 <!doctype html>
-<html lang="en" data-type="software" data-radius="soft" data-motion="on">
+<html lang="en" data-type="software" data-radius="square" data-motion="finite">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="page-type" content="software">
   <meta name="site-kind" content="software">
-  <meta name="description" content="Copy individual files between an ext2 USB drive and Windows with StickBridge. Download the unsigned Windows 11 x64 preview and review its requirements.">
-  <meta name="theme-color" content="#0a0d14">
+  <meta name="description" content="Copy files between an ext2 USB drive and your PC. Get the StickBridge Windows evaluation preview. Mac is coming soon.">
+  <meta name="theme-color" content="#08090b">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="StickBridge — Your Linux files. On Windows.">
-  <meta property="og:description" content="An ext2 USB file-transfer preview for Windows 11 x64. Read-only to start. Copy, not move. Mac is in development.">
+  <meta property="og:title" content="StickBridge — Linux files. Another way in.">
+  <meta property="og:description" content="Copy individual files between an ext2 USB drive and Windows. Unsigned evaluation preview. Mac is in development.">
   <meta name="twitter:card" content="summary">
-  <title>StickBridge — Your Linux files. On Windows.</title>
+  <title>StickBridge — Linux files. Another way in.</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./assets/styles.css">
   <link rel="stylesheet" href="./assets/landing.css">
   <script type="module" src="./assets/site.mjs"></script>
@@ -24,135 +24,109 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="./index.html" aria-label="StickBridge home">
-      <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg>
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg>
       <span>StickBridge</span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="#install">Installation</a>
-      <a href="#questions">Questions</a>
-      <a class="header-download" href="#download">Get Windows preview</a>
+      <a class="nav-how" href="#how-it-works">How it works</a>
+      <a class="nav-notes" href="./release-notes.html">Release notes</a>
+      <a class="header-download" href="#download">Downloads</a>
     </nav>
   </header>
   <main id="main" tabindex="-1">
     <section class="landing-hero wrap" aria-labelledby="hero-title">
-      <div class="hero-content">
-        <h1 id="hero-title">Your Linux files.<br><span>On Windows.</span></h1>
-        <p class="landing-lead">Copy individual files between an <strong>ext2 USB drive</strong> and your Windows PC. In either direction.</p>
-        <p class="scope-line">ext2 only. Ordinary files, not whole folders.</p>
-        <div class="landing-download" id="download" aria-labelledby="windows-title">
-          <div class="download-heading">
-            <h2 id="windows-title">Windows 11 <span>x64</span></h2>
-            <span class="preview-tag">Preview</span>
-          </div>
-          <p id="preview-notice" class="landing-notice"><strong>Unsigned evaluation preview.</strong> Not tested on real Windows hardware. Known USB connection and disconnect issues remain. <a href="./release-notes.html#known-issues">Review known issues.</a> Windows may show a security warning. Use only backed-up, noncritical test files—not a work drive.</p>
-          <p id="prerequisite-summary" class="landing-prerequisites">Requires administrator access, internet, WSL 2, usbipd-win and a private Ubuntu environment. Prerequisite setup and a reboot may be needed.</p>
-          <div class="landing-actions">
-            <a class="download-button" id="windows-download" role="link" aria-disabled="true" tabindex="-1" aria-describedby="release-status preview-notice prerequisite-summary">
-              <span data-download-label>Windows download pending</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>
-            </a>
-            <a class="requirements-link" href="./requirements.html">Read requirements</a>
-          </div>
-          <p class="release-status" id="release-status" role="status" aria-live="polite" data-release-status data-state="loading" hidden>Checking release availability…</p>
-          <noscript><p class="release-status">JavaScript is needed to confirm release availability. The download stays disabled.</p></noscript>
-          <details class="installer-details" id="installer-details" hidden>
-            <summary>Installer details &amp; checksum</summary>
-            <dl>
-              <div><dt>Version</dt><dd data-release-version></dd></div>
-              <div><dt>File</dt><dd data-release-filename></dd></div>
-              <div><dt>Size</dt><dd data-release-size></dd></div>
-              <div><dt>Published</dt><dd data-release-date></dd></div>
-              <div class="checksum"><dt>SHA-256</dt><dd><code data-release-sha256></code></dd></div>
-            </dl>
-            <p>Match the checksum before running setup. A matching checksum confirms file integrity, not hardware compatibility or safety.</p>
-          </details>
+      <div class="hero-stage">
+        <span class="ambient ambient-hero" aria-hidden="true"></span>
+        <h1 id="hero-title"><span>Linux files.</span><span>Another way in.</span></h1>
+        <div class="barcode-art" aria-hidden="true">
+          <div class="barcode-fallback"></div>
+          <canvas id="data-field" aria-hidden="true"></canvas>
         </div>
       </div>
+      <p class="landing-lead">Copy files between an <strong>ext2 USB drive</strong> and your PC.</p>
       <figure id="transfer-diagram" class="transfer-figure" data-direction="to-windows" aria-labelledby="diagram-title" aria-describedby="diagram-disclaimer">
-        <div class="diagram-intro">
-          <h2 id="diagram-title">A copy.<br>Not a move.</h2>
-          <p id="diagram-disclaimer">Transfer diagram. An explanation, not a live transfer or an app screenshot.</p>
-        </div>
-        <div class="direction-controls" role="group" aria-label="Transfer diagram direction" hidden>
-          <button type="button" data-transfer-direction="to-windows" aria-pressed="true" aria-controls="transfer-diagram">USB to PC</button>
-          <button type="button" data-transfer-direction="to-usb" aria-pressed="false" aria-controls="transfer-diagram">PC to USB</button>
-        </div>
-        <div class="transfer-diagram">
-          <div class="diagram-endpoints">
-            <div class="diagram-endpoint endpoint-usb">
-              <div class="usb-shape" aria-hidden="true"><div class="usb-connector"><i></i><i></i></div><div class="usb-body"><span>ext2</span></div></div>
-              <h3>ext2 USB drive</h3>
-              <p data-usb-role>Original file</p>
-            </div>
-            <div class="route-arrow" aria-hidden="true"><svg viewBox="0 0 80 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h74m-8-8 8 8-8 8"/></svg></div>
-            <div class="diagram-endpoint endpoint-pc">
-              <div class="pc-shape" aria-hidden="true"><div class="pc-screen"><span>Windows 11</span></div><div class="pc-stand"></div></div>
-              <h3>Windows PC</h3>
-              <p data-pc-role>New file copy</p>
-            </div>
+        <figcaption class="diagram-toolbar">
+          <p id="diagram-title">File-flow illustration <span id="diagram-disclaimer">/ Not a live transfer</span></p>
+          <div class="direction-controls" role="group" aria-label="Transfer diagram direction" hidden>
+            <button type="button" data-transfer-direction="to-windows" aria-pressed="true" aria-controls="transfer-diagram">USB to PC</button>
+            <button type="button" data-transfer-direction="to-usb" aria-pressed="false" aria-controls="transfer-diagram">PC to USB</button>
           </div>
-          <div class="diagram-route" aria-live="polite" aria-atomic="true">
-            <p id="transfer-route">ext2 USB drive to Windows PC</p>
-            <p id="transfer-explanation">Read from the USB drive. Keep the original on the drive.</p>
+        </figcaption>
+        <span class="ambient ambient-cyan" aria-hidden="true"></span>
+        <div class="diagram-endpoints">
+          <div class="diagram-endpoint endpoint-usb"><h2>ext2 USB</h2><p data-usb-role>Original file</p></div>
+          <div class="route-wire" aria-hidden="true">
+            <svg class="flow-arrow" viewBox="0 0 400 32" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 16h392m-9-9 9 9-9 9"/></svg>
+            <svg class="file-symbol" viewBox="0 0 36 46" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 1h21l9 9v35H3Z M24 1v10h9 M10 23h16 M10 29h16 M10 35h10"/></svg>
           </div>
+          <div class="diagram-endpoint endpoint-pc"><h2>Windows</h2><p data-pc-role>New file copy</p></div>
         </div>
-        <figcaption class="diagram-caption"><span class="diagram-caption-title">Through StickBridge</span><p>Start read-only. Choose a file and destination. Writing to USB requires an explicit choice.</p></figcaption>
+        <div class="diagram-route" aria-live="polite" aria-atomic="true">
+          <p id="transfer-route">ext2 USB drive to Windows PC</p>
+          <p id="transfer-explanation">Read from the USB drive. Keep the original on the drive.</p>
+        </div>
       </figure>
+      <section class="landing-download" id="download" aria-label="Platform downloads">
+        <p id="preview-notice" class="landing-notice"><strong>Unsigned evaluation preview. Not hardware-tested.</strong> Known USB connection and disconnect issues remain. Use backed-up, noncritical test files—not a work drive. <a href="./release-notes.html#known-issues">Known issues.</a></p>
+        <div class="platforms">
+          <div class="windows-platform" aria-labelledby="windows-title">
+            <div class="platform-heading"><h2 id="windows-title">Windows preview</h2><p>Windows 11 x64</p></div>
+            <a class="download-button" id="windows-download" role="link" aria-disabled="true" tabindex="-1" aria-describedby="release-status preview-notice prerequisite-summary">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 1h8v8H1zm10 0h8v8h-8zM1 11h8v8H1zm10 0h8v8h-8z"/></svg>
+              <span data-download-label>Windows download pending</span>
+            </a>
+          </div>
+          <div id="mac-status" class="mac-platform" aria-labelledby="mac-title">
+            <div class="platform-heading"><h2 id="mac-title">Mac</h2><p>In development</p></div>
+            <span class="coming-soon">Coming soon</span>
+          </div>
+        </div>
+        <div class="download-support">
+          <div class="release-information">
+            <p class="release-status" id="release-status" role="status" aria-live="polite" data-release-status data-state="loading" hidden>Checking release availability…</p>
+            <noscript><p class="release-status">JavaScript is needed to confirm release availability. The download stays disabled.</p></noscript>
+            <details class="installer-details" id="installer-details" hidden>
+              <summary>Installer details &amp; checksum</summary>
+              <dl>
+                <div><dt>Version</dt><dd data-release-version></dd></div>
+                <div><dt>File</dt><dd data-release-filename></dd></div>
+                <div><dt>Size</dt><dd data-release-size></dd></div>
+                <div><dt>Published</dt><dd data-release-date></dd></div>
+                <div class="checksum"><dt>SHA-256</dt><dd><code data-release-sha256></code></dd></div>
+              </dl>
+              <p>A matching checksum confirms download integrity—not compatibility or safety.</p>
+            </details>
+          </div>
+          <div class="prerequisite-information">
+            <p id="prerequisite-summary" class="landing-prerequisites">Requires admin access, WSL 2 and usbipd-win.</p>
+            <details class="compact-details" id="setup-details">
+              <summary>Setup requirements</summary>
+              <p>Requires administrator access, internet and a private Ubuntu environment. Install prerequisites first; a reboot may be needed. Windows may warn because this preview is unsigned.</p>
+              <a class="requirements-link" href="./requirements.html">Full setup guide</a>
+            </details>
+          </div>
+        </div>
+      </section>
     </section>
 
-    <section class="transfer-principles wrap" aria-labelledby="principles-title">
+    <section class="transfer-principles wrap" id="how-it-works" aria-labelledby="principles-title">
+      <span class="ambient ambient-violet" aria-hidden="true"></span>
       <div class="principles-intro">
-        <h2 id="principles-title">Your originals<br>stay put.</h2>
-        <p>Transfer individual files without reformatting your drive.</p>
+        <h2 id="principles-title">A copy.<br>Not a move.</h2>
+        <div class="source-proof" aria-hidden="true"><span>Original</span><span class="proof-line"></span><span>Original<br>+ copy</span></div>
       </div>
       <div class="principles-body">
-        <p class="principles-lead">Choose the file.<br>Choose where its copy goes.</p>
-        <dl class="principles-list">
-          <div><dt>Read-only first</dt><dd>Inspect the drive before enabling writes.</dd></div>
-          <div><dt>Copy, then check</dt><dd>The preview checks copied data and keeps the source file.</dd></div>
-          <div><dt>No replacement</dt><dd>Existing destination files are not overwritten.</dd></div>
-        </dl>
-        <p class="principles-note">These are intended preview behaviors, not a safety guarantee. Known connection and disconnect issues remain. No formatting, repair or delete tools. Back up your data first.</p>
+        <ul class="principles-list"><li>Start read-only.</li><li>Keep the original.</li><li>No destination overwrites.</li></ul>
+        <details class="compact-details" id="scope-details">
+          <summary>Supported drives &amp; limits</summary>
+          <p>ext2 USB drives and individual ordinary files only. No ext3/ext4, folder copies, formatting, repair or deletion. Writing to USB requires explicit permission. These preview behaviors are not a safety guarantee.</p>
+        </details>
       </div>
-    </section>
-
-    <section class="landing-install wrap" id="install" aria-labelledby="install-title">
-      <div class="landing-section-intro">
-        <h2 id="install-title">From setup<br>to first copy.</h2>
-        <p>Start with a backed-up, noncritical test drive. Setup does not bypass missing prerequisites.</p>
-        <a class="text-link" href="./requirements.html">Check your setup requirements</a>
-      </div>
-      <ol class="landing-steps">
-        <li><span class="step-number" aria-hidden="true">01</span><div><h3>Install the Windows preview</h3><p>Review the unsigned-preview warning and installer checksum before running setup or granting administrator access.</p></div></li>
-        <li><span class="step-number" aria-hidden="true">02</span><div><h3>Prepare the connection</h3><p>Follow graphical setup for WSL 2, usbipd-win and the private Ubuntu environment. You need internet access. Restart Windows if prompted.</p></div></li>
-        <li><span class="step-number" aria-hidden="true">03</span><div><h3>Connect, inspect, copy</h3><p>Connect your ext2 USB drive and start read-only. Copy individual files to your PC, or explicitly enable writing to copy files to the drive.</p></div></li>
-      </ol>
-    </section>
-
-    <section class="landing-questions wrap" id="questions" aria-labelledby="questions-title">
-      <div class="landing-section-intro"><h2 id="questions-title">Before you<br>plug in.</h2><p>The scope is deliberately narrow. Here is what this preview does—and does not—cover.</p></div>
-      <div class="questions-list">
-        <details open><summary>Which drives and files are supported?</summary><p>ext2-formatted USB drives and ordinary individual files only. This preview does not support ext3, ext4 or recursive folder copies. Device compatibility is not guaranteed.</p></details>
-        <details><summary>Has it been tested on a Windows PC?</summary><p>Not yet on real Windows hardware or a physical USB drive attached to it. A published installer and matching checksum do not establish hardware compatibility. Use a backed-up, noncritical test drive.</p></details>
-        <details><summary>Will it move or replace my files?</summary><p>No. The copy workflow preserves originals, checks copied data and does not overwrite existing destination files. It has no formatting, repair or delete tools. This is preview software, so keep backups rather than relying on those behaviors as a safety guarantee.</p></details>
-        <details><summary>Why does Windows show a warning?</summary><p>The preview installer is unsigned. Windows may warn when you open it. Review the release information and checksum before deciding whether to run it; do not treat a matching checksum as a security assessment.</p></details>
-        <details><summary>Does setup include all prerequisites?</summary><p>No. Administrator access, internet, WSL 2, usbipd-win and a private Ubuntu environment are required. Follow the graphical prerequisite setup; a reboot may be needed. <a href="./requirements.html">Read the full requirements.</a></p></details>
-      </div>
-    </section>
-
-    <div class="mac-row wrap" id="mac-status" aria-labelledby="mac-title">
-      <div class="mac-label"><h2 id="mac-title">Looking for Mac?</h2><span class="development-tag">In development</span></div>
-      <p>No Mac download available. The native file-copy backend is in development; physical USB validation and trusted signing are not complete.</p>
-    </div>
-    <section class="closing-download wrap" aria-labelledby="closing-title">
-      <div><h2 id="closing-title">Start with a test drive.</h2><p>Windows 11 x64. Unsigned preview. Keep your backups.</p></div>
-      <a class="closing-link" href="#download">Get the Windows preview<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
     </section>
   </main>
   <footer class="site-footer wrap">
     <span class="footer-brand">StickBridge</span>
-    <nav aria-label="Release information"><a href="./release-notes.html">Release notes</a><a href="./requirements.html">Requirements</a><a href="#download">Windows download</a></nav>
-    <span class="footer-status">Windows preview · Mac in development</span>
+    <nav aria-label="Release information"><a href="./release-notes.html">Release notes</a><a href="./requirements.html">Requirements</a><a href="#download">Downloads</a></nav>
   </footer>
 </body>
 </html>
