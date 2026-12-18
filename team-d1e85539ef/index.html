@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>StickBridge downloads for the team</title>
+<meta name="description" content="Download StickBridge for Mac or Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StickBridge downloads">
+<meta property="og:description" content="Download StickBridge for Mac or Windows.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/store.css">
+<link rel="stylesheet" href="assets/team.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-row">
+    <span class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg>
+      <span>STICKBRIDGE</span>
+    </span>
+    <span class="tagline">Linux files. Your Mac and PC.</span>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero compact">
+    <div class="wrap">
+      <p class="status-pill"><span class="dot" aria-hidden="true"></span>Team downloads &middot; please do not share this link</p>
+      <h1>Get StickBridge.</h1>
+      <p class="lead">Pick the download for your computer, then follow the steps under it. You only do the setup once.</p>
+    </div>
+  </section>
+
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <h2 id="download-title" class="eyebrow">Downloads</h2>
+      <div class="downloads">
+        <article class="download" aria-labelledby="win-title">
+          <div class="download-head"><h3 id="win-title">Windows</h3><span class="tag violet">Version 1.0.0</span></div>
+          <p class="meta">Windows 10 or 11, 64-bit. Works on its own: no Ext2Fsd needed. 81 MB.</p>
+          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.0/StickBridge-Setup-Windows.exe"><span class="prism-body">Download for Windows</span></a>
+          <ol>
+            <li>Open <b>StickBridge-Setup-Windows.exe</b> from your Downloads.</li>
+            <li>If a blue box says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>.</li>
+            <li>Click <b>Yes</b> when Windows asks to allow changes, then finish setup.</li>
+            <li>Open <b>StickBridge</b> from the desktop icon.</li>
+          </ol>
+        </article>
+
+        <article class="download" aria-labelledby="mac-title">
+          <div class="download-head"><h3 id="mac-title">Mac</h3><span class="tag amber">Version 0.2.0 (18)</span></div>
+          <p class="meta">Apple silicon Macs (M1 or newer) with macOS 26 or later. 9 MB.</p>
+          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.0/StickBridge-Mac.pkg"><span class="prism-body">Download for Mac</span></a>
+          <ol>
+            <li>Open <b>StickBridge-Mac.pkg</b> from your Downloads.</li>
+            <li>If the Mac says it cannot check the app, click <b>Done</b>. Open <b>System Settings &gt; Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>.</li>
+            <li>Finish the installer and type your Mac password when asked.</li>
+            <li>Open <b>StickBridge</b> from Applications. Click <b>USB helper setup</b>, then <b>Register helper</b>, and approve it in System Settings.</li>
+            <li>In <b>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</b>, turn on StickBridge. Quit StickBridge and open it again.</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="use-title">
+    <div class="wrap faq">
+      <h2 id="use-title" class="eyebrow">Good to know</h2>
+      <details open><summary>Putting files on a stick</summary><p>Plug in the stick, pick USBFINSTALL or DEBUGPLUG under Sources and click Open USB. Turn on Allow changes, then click Add files or drop files onto the list. When you are done, click Eject USB and wait for "Safe to unplug".</p></details>
+      <details><summary>Making a new install stick</summary><p>Put dbgplug.dcaf in a folder called "NC Updated FIles" on your desktop. Click Make install stick, pick the stick and confirm. This erases the whole stick, so double-check you picked the right one.</p></details>
+      <details><summary>After an update</summary><p>Close StickBridge before you install a new version. On a Mac, restart the computer after updating.</p></details>
+      <details><summary>Something went wrong</summary><p>Do not unplug the stick while StickBridge is working. Take a screenshot of the message and send it in. Keep a backup of anything important.</p></details>
+      <details><summary>Open source and file fingerprints</summary>
+        <p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Get the <a href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.0/StickBridge-Windows-source.zip">Windows source code (7 MB)</a>. The Mac source code ships inside the app, in Contents/Resources/Source. Font: <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, SIL Open Font License</a>.</p>
+        <p class="hash">SHA-256 fingerprints<br>
+          StickBridge-Setup-Windows.exe: 1bc4cbb084b53faee7a9db9ae70005f2059b0f17dd0bc920635b1c50319e4819<br>
+          StickBridge-Mac.pkg: 6d5bfa231f724b1d440774bb2d1f3f2f86ab46d1dab6426a035e4a0cd56016f1<br>
+          StickBridge-Windows-source.zip: 93da9a5244547bdc91311a3e3c1a48177ce3472d1be0ece4b70b849863a36362</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span class="brand small"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg><span>STICKBRIDGE</span></span>
+    <span>Linux files. Your Mac and PC.</span>
+  </div>
+</footer>
+</body>
+</html>
