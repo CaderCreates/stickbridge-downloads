@@ -1,131 +1,172 @@
 <!doctype html>
-<html lang="en" data-type="software" data-radius="square" data-motion="finite">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-type" content="software">
-  <meta name="site-kind" content="software">
-  <meta name="description" content="Copy files between an ext2 USB drive and your PC. StickBridge for Windows and Mac is coming soon.">
-  <meta name="theme-color" content="#08090b">
-  <meta name="color-scheme" content="dark">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="StickBridge — Linux files. Another way in.">
-  <meta property="og:description" content="Copy files between an ext2 USB drive and your PC. StickBridge for Windows and Mac is coming soon.">
-  <meta name="twitter:card" content="summary">
-  <title>StickBridge — Linux files. Another way in.</title>
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="./assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/styles.css">
-  <link rel="stylesheet" href="./assets/landing.css">
-  <script type="module" src="./assets/site.mjs"></script>
-  <script type="module" src="./assets/landing.mjs"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>StickBridge: Linux USB sticks from Mac and Windows</title>
+<meta name="description" content="StickBridge puts files on ext2 Linux USB sticks from a Mac or a Windows PC. Add, replace and delete files, make install sticks and eject safely.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StickBridge">
+<meta property="og:description" content="Put files on ext2 Linux USB sticks from a Mac or a Windows PC.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preload" href="assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/store.css">
+<script src="assets/edge.js" defer></script>
 </head>
-<body class="landing">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="brand" href="./index.html" aria-label="StickBridge home">
-      <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg>
-      <span>StickBridge</span>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-row">
+    <a class="brand" href="./" aria-label="StickBridge home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg>
+      <span>STICKBRIDGE</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a class="nav-how" href="#how-it-works">How it works</a>
-      <a class="nav-notes" href="./release-notes.html">Release notes</a>
-      <a class="header-download" href="#download">Downloads</a>
+    <span class="tagline">Linux files. Your Mac and PC.</span>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="requirements.html">Requirements</a>
+      <a class="chip-button" href="release-notes.html">Release notes</a>
     </nav>
-  </header>
-  <main id="main" tabindex="-1">
-    <section class="landing-hero wrap" aria-labelledby="hero-title">
-      <div class="hero-stage">
+  </div>
+</header>
 
-        <h1 id="hero-title"><span>Linux files.</span><span>Another way in.</span></h1>
-        <div class="barcode-art" aria-hidden="true">
-          <div class="barcode-fallback"></div>
-          <canvas id="data-field" aria-hidden="true"></canvas>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="status-pill"><span class="dot ready" aria-hidden="true"></span>Now on Mac and Windows</p>
+        <h1>Linux USB sticks, made simple.</h1>
+        <p class="lead">StickBridge puts files on ext2 USB sticks from a Mac or a Windows PC. Add, replace and delete files, build a fresh install stick in one step, and eject safely. No terminal, no extra tools.</p>
+        <div class="actions">
+          <a class="prism prism-button" href="#how"><span class="prism-body">See how it works</span></a>
+          <a class="button" href="requirements.html">Requirements</a>
         </div>
       </div>
-      <p class="landing-lead">Copy files between an <strong>ext2 USB drive</strong> and your PC.</p>
-      <figure id="transfer-diagram" class="transfer-figure" data-direction="to-windows" aria-labelledby="diagram-title" aria-describedby="diagram-disclaimer">
-        <figcaption class="diagram-toolbar">
-          <p id="diagram-title">File-flow illustration <span id="diagram-disclaimer">/ Not a live transfer</span></p>
-          <div class="direction-controls" role="group" aria-label="Transfer diagram direction" hidden>
-            <button type="button" data-transfer-direction="to-windows" aria-pressed="true" aria-controls="transfer-diagram">USB to PC</button>
-            <button type="button" data-transfer-direction="to-usb" aria-pressed="false" aria-controls="transfer-diagram">PC to USB</button>
+
+      <figure class="app-shot" aria-labelledby="shot-caption">
+        <div class="window">
+          <div class="window-bar">
+            <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg>STICKBRIDGE</span>
           </div>
-        </figcaption>
-        <span class="rgb-outline" aria-hidden="true"><span class="edge-spark spark-cyan"></span><span class="edge-spark spark-pink"></span><span class="edge-spark spark-green"></span></span>
-        <div class="diagram-endpoints">
-          <div class="diagram-endpoint endpoint-usb"><h2>ext2 USB</h2><p data-usb-role>Original file</p></div>
-          <div class="route-wire" aria-hidden="true">
-            <svg class="flow-arrow" viewBox="0 0 400 32" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 16h392m-9-9 9 9-9 9"/></svg>
-            <svg class="file-symbol" viewBox="0 0 36 46" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 1h21l9 9v35H3Z M24 1v10h9 M10 23h16 M10 29h16 M10 35h10"/></svg>
+          <div class="window-body">
+            <div class="pane sources">
+              <p class="pane-title">Sources</p>
+              <p class="source active">USBFINSTALL<small>ext2 &middot; USB</small></p>
+              <p class="source">DEBUGPLUG<small>ext2 &middot; USB</small></p>
+              <span class="fake-button">Make install stick...</span>
+              <p class="safe"><span class="ok" aria-hidden="true"></span>Safe to unplug</p>
+            </div>
+            <div class="pane center">
+              <p class="shot-title">USBFINSTALL</p>
+              <div class="prism prism-list"><div class="prism-body">
+                <div class="row head"><span>Name</span><span>Kind</span></div>
+                <div class="row"><span><b class="folder" aria-hidden="true"></b>System Volume Information</span><span>Folder</span></div>
+                <div class="row selected"><span><b class="file" aria-hidden="true"></b>app.update</span><span>File</span></div>
+                <div class="row"><span><b class="file" aria-hidden="true"></b>firmware.update</span><span>File</span></div>
+                <div class="row"><span><b class="file" aria-hidden="true"></b>image.update</span><span>File</span></div>
+                <div class="row empty"></div>
+                <div class="row empty"></div>
+              </div></div>
+            </div>
+            <div class="pane files">
+              <p class="pane-title">Files</p>
+              <span class="fake-button strong">+ Add files...</span>
+              <p class="toggle-row">Allow changes <span class="toggle" aria-hidden="true"></span></p>
+              <span class="fake-button">Eject USB</span>
+            </div>
           </div>
-          <div class="diagram-endpoint endpoint-pc"><h2>Windows</h2><p data-pc-role>New file copy</p></div>
         </div>
-        <div class="diagram-route" aria-live="polite" aria-atomic="true">
-          <p id="transfer-route">ext2 USB drive to Windows PC</p>
-          <p id="transfer-explanation">Read from the USB drive. Keep the original on the drive.</p>
-        </div>
+        <figcaption id="shot-caption">Illustration of the StickBridge window. File names are examples.</figcaption>
       </figure>
-      <section class="landing-download" id="download" aria-label="Platform downloads">
-        <p id="preview-notice" class="landing-notice"><strong>The first Windows preview has been withdrawn.</strong> A new Windows version and the Mac version are on the way.</p>
-        <div class="platforms">
-          <div class="windows-platform" aria-labelledby="windows-title">
-            <div class="platform-heading"><h2 id="windows-title">Windows</h2><p>In development</p></div>
-            <a class="download-button" id="windows-download" role="link" aria-disabled="true" tabindex="-1" aria-describedby="release-status preview-notice prerequisite-summary">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 1h8v8H1zm10 0h8v8h-8zM1 11h8v8H1zm10 0h8v8h-8z"/></svg>
-              <span data-download-label>Windows download pending</span>
-            </a>
-          </div>
-          <div id="mac-status" class="mac-platform" aria-labelledby="mac-title">
-            <div class="platform-heading"><h2 id="mac-title">Mac</h2><p>In development</p></div>
-            <span class="coming-soon">Coming soon</span>
-          </div>
-        </div>
-        <div class="download-support">
-          <div class="release-information">
-            <p class="release-status" id="release-status" role="status" aria-live="polite" data-release-status data-state="loading" hidden>Checking release availability…</p>
-            <noscript><p class="release-status">JavaScript is needed to confirm release availability. The download stays disabled.</p></noscript>
-            <details class="installer-details" id="installer-details" hidden>
-              <summary>Installer details &amp; checksum</summary>
-              <dl>
-                <div><dt>Version</dt><dd data-release-version></dd></div>
-                <div><dt>File</dt><dd data-release-filename></dd></div>
-                <div><dt>Size</dt><dd data-release-size></dd></div>
-                <div><dt>Published</dt><dd data-release-date></dd></div>
-                <div class="checksum"><dt>SHA-256</dt><dd><code data-release-sha256></code></dd></div>
-              </dl>
-              <p>A matching checksum confirms download integrity—not compatibility or safety.</p>
-            </details>
-          </div>
-          <div class="prerequisite-information">
-            <p id="prerequisite-summary" class="landing-prerequisites">Requirements will be listed with the new release.</p>
-            <details class="compact-details" id="setup-details">
-              <summary>Setup requirements</summary>
-              <p>The withdrawn preview needed WSL 2, usbipd-win and a private Ubuntu environment. The new version will not.</p>
-            </details>
-          </div>
-        </div>
-      </section>
-    </section>
+    </div>
+  </section>
 
-    <section class="transfer-principles wrap" id="how-it-works" aria-labelledby="principles-title">
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <p class="eyebrow">Features</p>
+      <h2 id="features-title">Everything the stick needs, in one window.</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Add, replace and delete</h3>
+          <p>Drop files onto the window. StickBridge copies them onto the stick, replaces older versions and removes what you no longer need.</p>
+        </article>
+        <article class="card">
+          <h3>Make install stick</h3>
+          <p>Erases a stick of 8 GB or more and splits it into USBFINSTALL and DEBUGPLUG, set up the same way as a known good stick.</p>
+        </article>
+        <article class="card">
+          <h3>Every copy checked</h3>
+          <p>After each copy, StickBridge reads the file back and compares it, so a bad copy never goes unnoticed.</p>
+        </article>
+        <article class="card">
+          <h3>Safe eject</h3>
+          <p>Press Eject USB and wait for "Safe to unplug". The light around the window shows when it is finished.</p>
+        </article>
+        <article class="card">
+          <h3>Both halves of the stick</h3>
+          <p>Switch between USBFINSTALL and DEBUGPLUG in the Sources list. No remounting, no second tool.</p>
+        </article>
+        <article class="card">
+          <h3>Read-only until you say so</h3>
+          <p>Nothing on the stick changes until you turn on Allow changes, so looking around is always safe.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-      <div class="principles-intro">
-        <h2 id="principles-title">A copy.<br>Not a move.</h2>
-        <div class="source-proof" aria-hidden="true"><span>Original</span><span class="proof-line"></span><span>Original<br>+ copy</span></div>
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three steps from a blank stick to files on it.</h2>
+      <ol class="steps">
+        <li><span class="step-no">01</span><h3>Plug in a stick</h3><p>Pick USBFINSTALL or DEBUGPLUG under Sources and click Open USB. New stick? Click Make install stick first.</p></li>
+        <li><span class="step-no">02</span><h3>Add your files</h3><p>Turn on Allow changes, then click Add files or drop files onto the list. Each copy is checked.</p></li>
+        <li><span class="step-no">03</span><h3>Eject safely</h3><p>Click Eject USB and wait for "Safe to unplug" before you pull the stick out.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <p class="eyebrow">Download</p>
+      <h2 id="download-title">For our team.</h2>
+      <p class="muted-copy">StickBridge is not available to the public yet. Team members: use the private download link you were sent.</p>
+      <div class="downloads">
+        <article class="download">
+          <div class="download-head"><h3>Mac</h3><span class="tag amber">Version 0.2.0 (18)</span></div>
+          <p>Apple silicon Macs (M1 or newer) with macOS 26 or later. Installs a small USB helper so StickBridge can reach the stick.</p>
+        </article>
+        <article class="download">
+          <div class="download-head"><h3>Windows</h3><span class="tag violet">Version 1.0.0</span></div>
+          <p>Windows 10 or 11, 64-bit. Works on its own, with no Ext2Fsd or other drivers needed.</p>
+        </article>
       </div>
-      <div class="principles-body">
-        <ul class="principles-list"><li>Start read-only.</li><li>Keep the original.</li><li>No destination overwrites.</li></ul>
-        <details class="compact-details" id="scope-details">
-          <summary>Supported drives &amp; limits</summary>
-          <p>ext2 USB drives and individual ordinary files only. No ext3/ext4, folder copies, formatting, repair or deletion. Writing to USB requires explicit permission. These preview behaviors are not a safety guarantee.</p>
-        </details>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer wrap">
-    <span class="footer-brand">StickBridge</span>
-    <nav aria-label="Release information"><a href="./release-notes.html">Release notes</a><a href="./requirements.html">Requirements</a><a href="#download">Downloads</a></nav>
-  </footer>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faq-title">Good to know.</h2>
+      <details><summary>Which sticks work?</summary><p>USB sticks formatted as ext2, including sticks made with Partition Wizard. Make install stick needs a stick of 8 GB or more and erases it first.</p></details>
+      <details><summary>Do I still need Ext2Fsd on Windows?</summary><p>No. The Windows version of StickBridge reads and writes the stick on its own.</p></details>
+      <details><summary>Can it damage my files?</summary><p>Every stick opens read-only. Changes only happen after you turn on Allow changes, and each copy is checked. Do not unplug the stick while StickBridge is working, and keep a backup of anything important.</p></details>
+      <details><summary>Is any of it open source?</summary><p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Its source code comes with each download. The font is <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, under the SIL Open Font License</a>.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span class="brand small"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg><span>STICKBRIDGE</span></span>
+    <span><a href="requirements.html">Requirements</a> &middot; <a href="release-notes.html">Release notes</a></span>
+  </div>
+</footer>
 </body>
 </html>

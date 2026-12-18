@@ -1,38 +1,64 @@
 <!doctype html>
-<html lang="en" data-type="software">
+<html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Preview release notes — StickBridge</title>
-  <meta name="description" content="What is included in the StickBridge 0.1.0-preview.1 Windows installer, known limitations, and Mac development status.">
-  <meta name="theme-color" content="#0a0d14"><meta name="color-scheme" content="dark">
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./assets/styles.css">
-  <script type="module" src="./assets/site.mjs"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>StickBridge release notes</title>
+<meta name="description" content="What changed in each StickBridge version for Mac and Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StickBridge release notes">
+<meta property="og:description" content="What changed in each StickBridge version for Mac and Windows.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preload" href="assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/store.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap"><a class="brand" href="./index.html"><svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z" fill="currentColor"/></svg><span>StickBridge</span></a><nav aria-label="Main navigation"><a href="./index.html#download">Download</a><a href="./requirements.html">Requirements</a></nav></header>
-  <main id="main" class="document wrap" tabindex="-1">
-    <a class="back-link" href="./index.html">← Back to downloads</a>
-    <p class="document-version">0.1.0-preview.1 · Windows 11 x64</p>
-    <h1>Preview release notes.</h1>
-    <p class="document-lead"><strong>Withdrawn:</strong> this Windows preview is no longer offered. A new Windows version is in development.</p>
-    <p class="document-lead">The first Windows preview is packaged as a setup installer. It remains unsigned and has not been tested on real Windows hardware.</p>
-    <p class="release-status" role="status" data-release-status data-state="loading" hidden>Checking release availability…</p>
-    <noscript><p class="release-status">JavaScript is disabled. Release availability cannot be checked here; the requirements and notes below remain readable.</p></noscript>
-    <h2>In this release</h2>
-    <ul><li>A Windows setup executable: <code>StickBridge-Setup-Windows-x64.exe</code>.</li><li>Desktop and Start menu shortcuts, plus an uninstaller.</li><li>The app’s .NET runtime is included.</li><li>A graphical prerequisite flow for WSL 2, usbipd-win and a private Ubuntu environment. Administrator access, internet and possibly a Windows reboot are still required.</li><li>Individual-file copying to and from ext2 USB drives, starting with a read-only mount. Writing is explicit; copying verifies data, avoids overwriting existing destination files and preserves originals.</li></ul>
-    <h2 id="known-issues">Known issues</h2>
-    <p>Code review identified the following input-dependent problems in this preview. They have not been reproduced on Windows hardware or fixed in the published installer. This is an evaluation build, not ready for worker use.</p>
-    <ul><li><strong>Connection and disconnect:</strong> USB devices with lowercase or mixed-case serial numbers can attach but fail identification, leaving normal disconnect blocked.</li><li><strong>Export filenames:</strong> Some valid Linux filenames, including names with a colon or Windows-reserved names, are rejected before you can choose a replacement Windows filename.</li><li><strong>Write-state recovery:</strong> If saving the session state fails after writing is enabled, normal release may remain blocked.</li></ul>
-    <p>If the app cannot confirm disconnect, keep the USB connected and ask the owner for help. Do not bypass the identity checks or pull the drive out during a write.</p>
-    <h2>Other limitations</h2>
-    <ul><li>No end-to-end verification on a real Windows PC or physical USB drive.</li><li>No guarantee of support for a particular drive, enclosure, adapter or computer.</li><li>No recursive folder copying.</li><li>The unsigned installer may trigger Windows security warnings.</li><li>Installer completion does not bypass or prove that all Linux and USB prerequisites are satisfied.</li></ul>
-    <div class="document-notice">Use a backed-up test drive and noncritical files. A verified installer checksum only confirms the downloaded file matches the release; it does not validate the transfer engine.</div>
-    <h2>Mac is in development</h2>
-    <p>The native Mac version is in development. Physical USB validation and trusted signing are incomplete, so no public Mac installer is offered.</p>
-    <h2>Setup information</h2>
-    <p>Read the <a href="./requirements.html">full Windows requirements</a> before opening setup.</p>
-  </main>
-  <footer class="site-footer wrap"><span class="footer-brand">StickBridge</span><nav aria-label="Release information"><a href="./index.html">Downloads</a><a href="./requirements.html">Requirements</a></nav><span class="footer-status">Windows and Mac in development</span></footer>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-row">
+    <a class="brand" href="./" aria-label="StickBridge home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg>
+      <span>STICKBRIDGE</span>
+    </a>
+    <span class="tagline">Linux files. Your Mac and PC.</span>
+    <nav class="nav" aria-label="Main">
+      <a href="./#features">Features</a>
+      <a href="requirements.html">Requirements</a>
+      <a class="chip-button" href="release-notes.html" aria-current="page">Release notes</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap">
+    <p class="eyebrow">Release notes</p>
+    <h1>What changed.</h1>
+    <p class="lead">The newest version is at the top.</p>
+
+    <section class="doc-block" aria-labelledby="r1">
+      <h2 id="r1">Mac 0.2.0 (18) and Windows 1.0.0</h2>
+      <p class="when">December 17, 2026</p>
+      <ul>
+        <li>First team release for Mac and Windows.</li>
+        <li>Add, replace and delete files on ext2 USB sticks, with every copy checked.</li>
+        <li>Make install stick: splits a stick into USBFINSTALL and DEBUGPLUG and adds the debug plug file.</li>
+        <li>Eject USB waits until the stick is safe to unplug.</li>
+        <li>The Windows version works on its own, with no Ext2Fsd needed.</li>
+      </ul>
+    </section>
+    <a class="back" href="./">Back to StickBridge</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span class="brand small"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h7v9h11v13h-7v-9H7Z"/></svg><span>STICKBRIDGE</span></span>
+    <span><a href="requirements.html">Requirements</a> &middot; <a href="release-notes.html">Release notes</a></span>
+  </div>
+</footer>
 </body>
 </html>

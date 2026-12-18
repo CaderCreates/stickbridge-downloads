@@ -7,3 +7,15 @@
 .notes{margin:0;padding-left:20px;color:var(--muted);line-height:1.7}
 .hash{font-size:12px;word-break:break-all;color:var(--muted)}
 .footer a{color:inherit}
+
+/* The app's glass edge around each download, drawn by edge.js. The CSS outline is the fallback. */
+#download{overflow:clip}
+#download .downloads{gap:40px}
+.prism-panel{display:flex}
+.prism-panel>.prism-body{flex:1;min-width:0;border:0;background:linear-gradient(#13161d,#0c0e13)}
+.prism.live::before,.prism.live::after{display:none}
+.prism.live>.prism-body{margin:0;border-radius:var(--r)}
+.prism>.edge{position:absolute;left:-40px;top:-40px;max-width:none;pointer-events:none;z-index:1}
+@media (max-width:980px){#download .downloads{gap:32px}}
+@media (max-width:680px){.prism-panel>.prism-body{padding:22px}}
+@media (prefers-contrast:more){.prism::before{background:var(--ink);animation:none}.prism::after{display:none}}
