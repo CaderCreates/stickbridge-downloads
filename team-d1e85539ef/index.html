@@ -46,9 +46,9 @@
       <h2 id="download-title" class="eyebrow">Downloads</h2>
       <div class="downloads">
         <article class="prism prism-panel" aria-labelledby="win-title"><div class="prism-body download">
-          <div class="download-head"><h3 id="win-title">Windows</h3><span class="tag violet">Version 1.0.3</span></div>
-          <p class="meta">Windows 10 or 11, 64-bit. Works on its own: no Ext2Fsd needed. 82 MB.</p>
-          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.3/StickBridge-Setup-Windows.exe"><span class="prism-body">Download for Windows</span></a>
+          <div class="download-head"><h3 id="win-title">Windows</h3><span class="tag violet">Version 1.0.5</span></div>
+          <p class="meta">Released December 19, 2026. Windows 10 or 11, 64-bit. Works on its own: no Ext2Fsd needed. 82 MB.</p>
+          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.5/StickBridge-Setup-Windows.exe"><span class="prism-body">Download for Windows</span></a>
           <ol>
             <li>Open <b>StickBridge-Setup-Windows.exe</b> from your Downloads.</li>
             <li>If a blue box says <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>.</li>
@@ -58,9 +58,9 @@
         </div></article>
 
         <article class="prism prism-panel" aria-labelledby="mac-title"><div class="prism-body download">
-          <div class="download-head"><h3 id="mac-title">Mac</h3><span class="tag amber">Version 0.2.0 (22)</span></div>
-          <p class="meta">Apple silicon Macs (M1 or newer) with macOS 26 or later. Approved by Apple. 10 MB.</p>
-          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-mac-22/StickBridge-Mac.pkg"><span class="prism-body">Download for Mac</span></a>
+          <div class="download-head"><h3 id="mac-title">Mac</h3><span class="tag amber">Version 0.2.0 (24)</span></div>
+          <p class="meta">Released December 19, 2026. Apple silicon Macs (M1 or newer) with macOS 26 or later. Approved by Apple. 10 MB.</p>
+          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-mac-24/StickBridge-Mac.pkg"><span class="prism-body">Download for Mac</span></a>
           <ol>
             <li>Open <b>StickBridge-Mac.pkg</b> from your Downloads.</li>
             <li>Finish the installer and type your Mac password when asked.</li>
@@ -76,15 +76,18 @@
     <div class="wrap faq">
       <h2 id="use-title" class="eyebrow">Good to know</h2>
       <details open><summary>Putting files on a stick</summary><p>Plug in the stick, pick USBFINSTALL or DEBUGPLUG under Sources and click Open USB. Turn on Allow changes, then click Add files or drop files onto the list. When you are done, click Eject USB and wait for "Safe to unplug".</p></details>
+      <details><summary>Getting the newest files</summary><p>Open StickBridge and click Team files. Type the team code you were given once, then click Download. The newest file is at the top, and each file shows the date it was released. Downloads are saved in "StickBridge Team Files" in your Downloads folder, and the debug file is found by Make install stick by itself.</p></details>
+      <details><summary>Updating a stick you already have</summary><p>Plug in the install stick, open StickBridge and click Update my stick. It downloads the newest team files, replaces the older ones on the stick and checks each copy. Nothing else on the stick is touched. Wait for "Safe to unplug".</p></details>
+      <details><summary>Releasing new files to the team</summary><p>Click Team files and enter the team code. Click Share files, paste the upload key you were given and click Connect. You do this once. After that, click Add files each time you have something new. A file with the same name replaces the old one. If the name changed but it looks like a newer version, StickBridge asks if it should replace the older one. Everyone sees the new release date.</p></details>
       <details><summary>Making a new install stick</summary><p>Click Make install stick, pick the stick and confirm. This erases the whole stick, so double-check you picked the right one. You do not need the debug file: leave "Add dbgplug.dcaf to DEBUGPLUG" off to make the stick without it. If you have the file, turn that switch on and choose it.</p></details>
       <details><summary>After an update</summary><p>StickBridge does not update by itself. Come back to this page, download the new version, close StickBridge and install it over the old one. On a Mac, restart the computer after updating.</p></details>
       <details><summary>Something went wrong</summary><p>Do not unplug the stick while StickBridge is working. Take a screenshot of the message and send it in. Keep a backup of anything important.</p></details>
       <details><summary>Open source and file fingerprints</summary>
-        <p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Get the <a href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.3/StickBridge-Windows-source.zip">Windows source code (8 MB)</a>. The Mac source code ships inside the app, in Contents/Resources/Source. Font: <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, SIL Open Font License</a>.</p>
+        <p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Get the <a href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.5/StickBridge-Windows-source.zip">Windows source code (8 MB)</a>. The Mac source code ships inside the app, in Contents/Resources/Source. Font: <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, SIL Open Font License</a>.</p>
         <p class="hash">SHA-256 fingerprints<br>
-          StickBridge-Setup-Windows.exe: 24e9ad6ec893891b914e242ffa6559039b9c0980eafb81a74b6182da834065ba<br>
-          StickBridge-Mac.pkg: b0d6faba060debd4d31c21658ee058848f1ac16f897dbb63a205a1662b48c83e<br>
-          StickBridge-Windows-source.zip: b28fe8e4ec06fb45aeb20ce4954c78e15cb3ce76dceab9acd28cf32165348756</p>
+          StickBridge-Setup-Windows.exe: d462adb243f2561cdc3ed598d32ad8b78ef84b12b0d7761cecc7935e75b7b078<br>
+          StickBridge-Mac.pkg: acd3667238999b37382081f8ea21066532861c25db3db5715e09bb9067189696<br>
+          StickBridge-Windows-source.zip: 6f87425518755d3b4ba17c58656b6b1a82c002c5cfc8518e8655271229ce883a</p>
       </details>
     </div>
   </section>
