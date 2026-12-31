@@ -37,7 +37,7 @@
     <div class="wrap">
       <p class="status-pill"><span class="dot" aria-hidden="true"></span>Team downloads &middot; please do not share this link</p>
       <h1>Get StickBridge.</h1>
-      <p class="lead">Choose your computer below. Already using StickBridge 1.0.7 or later on Windows? Click Update app in StickBridge.</p>
+      <p class="lead">Already have <b>Update app</b>? Eject your stick and click it in StickBridge. Otherwise, download the installer for your computer below.</p>
     </div>
   </section>
 
@@ -46,25 +46,25 @@
       <h2 id="download-title" class="eyebrow">Downloads</h2>
       <div class="downloads">
         <article class="prism prism-panel" aria-labelledby="win-title"><div class="prism-body download">
-          <div class="download-head"><h3 id="win-title">Windows</h3><span class="tag violet">Version 1.0.7</span></div>
+          <div class="download-head"><h3 id="win-title">Windows</h3><span class="tag violet">Version 1.0.9</span></div>
           <p class="meta">December 31, 2026. Windows 10 or 11, 64-bit. 82 MB. Unsigned installer. Windows may show an unknown publisher warning.</p>
-          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.7/StickBridge-Setup-Windows.exe"><span class="prism-body">Download for Windows</span></a>
+          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.9/StickBridge-Setup-Windows.exe"><span class="prism-body">Download for Windows</span></a>
           <ol>
             <li>Finish any transfers, eject your stick and close StickBridge.</li>
             <li>Open <b>StickBridge-Setup-Windows.exe</b> and follow the setup prompts. You can install over your old version.</li>
-            <li>On the last screen, uncheck <b>Open StickBridge</b>. Click <b>Finish</b> and open StickBridge from the Start menu.</li>
+            <li>Click <b>Finish</b>, then open StickBridge from the Start menu.</li>
             <li>For future versions, click <b>Update app</b> in StickBridge.</li>
           </ol>
         </div></article>
 
         <article class="prism prism-panel" aria-labelledby="mac-title"><div class="prism-body download">
-          <div class="download-head"><h3 id="mac-title">Mac</h3><span class="tag amber">Version 0.2.0 (24)</span></div>
-          <p class="meta">Released December 19, 2026. Apple silicon Macs (M1 or newer) with macOS 26 or later. Approved by Apple. 10 MB.</p>
-          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-mac-24/StickBridge-Mac.pkg"><span class="prism-body">Download for Mac</span></a>
+          <div class="download-head"><h3 id="mac-title">Mac</h3><span class="tag amber">Version 0.2.0 (26)</span></div>
+          <p class="meta">December 31, 2026. Apple silicon (M1 or newer) with macOS 26 or later. Notarized by Apple. 10.6 MB.</p>
+          <a class="prism prism-button" href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-mac-26/StickBridge-Mac.pkg"><span class="prism-body">Download for Mac</span></a>
           <ol>
-            <li>Open <b>StickBridge-Mac.pkg</b> from your Downloads.</li>
-            <li>Finish the installer and type your Mac password when asked.</li>
-            <li>Open <b>StickBridge</b> from Applications. Click <b>USB helper setup</b>, then <b>Register helper</b>, and approve it in System Settings.</li>
+            <li>Eject your stick, quit StickBridge and open <b>StickBridge-Mac.pkg</b>.</li>
+            <li>Follow the installer prompts, then restart your Mac.</li>
+            <li>First install only. Open <b>StickBridge</b> from Applications. Click <b>USB helper setup</b>, then <b>Register helper</b>, and approve it in System Settings.</li>
             <li>In <b>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</b>, turn on StickBridge. Quit StickBridge and open it again.</li>
           </ol>
         </div></article>
@@ -76,19 +76,19 @@
     <div class="wrap faq">
       <h2 id="use-title" class="eyebrow">Good to know</h2>
       <details open><summary>Putting files on a stick</summary><p>Plug in the stick and choose USBFINSTALL or DEBUGPLUG under Sources in StickBridge. Click Open USB. On Windows, cancel any prompt to format the stick. You can use StickBridge even if File Explorer cannot show the files. Turn on Allow changes, then click Add files or drop files onto the list. When you are done, click Eject USB and wait for "Safe to unplug".</p></details>
-      <details><summary>Getting the newest files</summary><p>Open StickBridge and click Team files. Type the team code you were given once, then click Download. The newest file is at the top, and each file shows the date it was released. Downloads are saved in "StickBridge Team Files" in your Downloads folder, and the debug file is found by Make install stick by itself.</p></details>
-      <details><summary>Updating a stick you already have</summary><p>Plug in the install stick, open StickBridge and click Update my stick. It downloads the newest team files, replaces the older ones on the stick and checks each copy. Nothing else on the stick is touched. Wait for "Safe to unplug".</p></details>
-      <details><summary>Releasing new files to the team</summary><p>Click Team files and enter the team code. Click Share files, paste the upload key you were given and click Connect. You do this once. After that, click Add files each time you have something new. A file with the same name replaces the old one. If the name changed but it looks like a newer version, StickBridge asks if it should replace the older one. Everyone sees the new release date.</p></details>
-      <details><summary>Making a new install stick</summary><p>Click Make install stick, pick the stick and confirm. This erases the whole stick, so double-check you picked the right one. You do not need the debug file: leave "Add dbgplug.dcaf to DEBUGPLUG" off to make the stick without it. If you have the file, turn that switch on and choose it.</p></details>
-      <details><summary>Updating the StickBridge app</summary><p>On Windows 1.0.7 or later, eject your stick and click <b>Update app</b>. If a newer version is available, click <b>Update now</b> and follow the Windows prompts. <b>Update my stick</b> updates files on the USB stick. On older Windows versions or a Mac, download the installer above and close StickBridge before installing. Restart your Mac after an update.</p></details>
-      <details><summary>Renewing a debug file on Windows</summary><p>Open StickBridge from the Start menu and click <b>Renew debug file</b>. This opens your separately supplied Brightstar USB File Encryptor. It requires an authorized copy on your PC. Check the expiration date and destination before creating the file. Put the new <b>dbgplug.dcaf</b> on <b>DEBUGPLUG</b> in StickBridge.</p></details>
+      <details><summary>Getting the newest files</summary><p>Open <b>Team files</b> and enter your team code once. The newest uploads come first. <b>Shared</b> shows the date and time of each upload in your local time. Click <b>Download</b> or <b>Update</b>. Look in Downloads under <b>StickBridge Team Files</b>.</p></details>
+      <details><summary>Updating a stick you already have</summary><p>Plug in the install stick and click <b>Update my stick</b>. Review the dates and changes before you click <b>Update stick</b>. A different team copy can be older than your local file. Wait for <b>Safe to unplug</b>.</p></details>
+      <details><summary>Releasing new files to the team</summary><p>In <b>Team files</b>, connect with your team code and upload key. Drop files into the window or click <b>Add team files</b>. Check which versions will be replaced, then confirm. Each shared file gets its own date and time.</p></details>
+      <details><summary>Making a new install stick</summary><p>Click <b>Make install stick</b>. This erases the entire stick. Check the selected device first. To include the optional debug file, turn on <b>Add dbgplug.dcaf to DEBUGPLUG</b> and check the share date. If the selected file differs from the team copy, use <b>Choose</b> to select the file you want. The share date does not tell you when the file expires.</p></details>
+      <details><summary>Updating the StickBridge app</summary><p>On Windows 1.0.7 or later and Mac build 25 or later, finish transfers and eject your stick. Click <b>Update app</b>, then <b>Update now</b> if offered. Follow the installer prompts. Restart your Mac after installing. If the button is missing, download the installer above once. <b>Update my stick</b> updates the files on your USB stick.</p></details>
+      <details><summary>Renewing a debug file</summary><p>Open <b>Renew debug file</b>. On Windows, click <b>Open Brightstar</b> to use your separately supplied USB File Encryptor. Choose <b>Browse USB</b> in Brightstar and save to the folder shown in StickBridge. StickBridge detects the file there. You can also click <b>Use existing file</b>. On Mac, put the file in a folder named <b>New StickBridge Debug</b> on your Desktop or in Downloads, or click <b>Get team copy</b>. Review the destination before copying. Sharing with the team is a separate step.</p></details>
       <details><summary>Something went wrong</summary><p>Do not unplug the stick while StickBridge is working. Take a screenshot of the message and send it in. Keep a backup of anything important.</p></details>
       <details><summary>Open source and file fingerprints</summary>
-        <p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Get the <a href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.7/StickBridge-Windows-source.zip">Windows source code (8 MB)</a>. The Mac source code ships inside the app, in Contents/Resources/Source. Font: <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, SIL Open Font License</a>.</p>
+        <p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Get the <a href="https://github.com/CaderCreates/stickbridge-downloads/releases/download/team-1.0.9/StickBridge-Windows-source.zip">Windows source code (8 MB)</a>. The Mac source code ships inside the app, in Contents/Resources/Source. Font: <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, SIL Open Font License</a>.</p>
         <p class="hash">SHA-256 fingerprints<br>
-          StickBridge-Setup-Windows.exe: 6625f37960fce77e474331473869c439b6c73e66c1e7be65c3f92d5bae0eb74a<br>
-          StickBridge-Mac.pkg: acd3667238999b37382081f8ea21066532861c25db3db5715e09bb9067189696<br>
-          StickBridge-Windows-source.zip: c79170a2d8e7f6be30a7fd950531f1dc4d5bd3dc2d1346783029d596d1ea0c31</p>
+          StickBridge-Setup-Windows.exe: 6632aeb4125d6a45babcd48c22656ff208da8f4a76cfe853219f1e538b82b871<br>
+          StickBridge-Mac.pkg: d2ee8cd1a8477516bbbbf26e5487bfb30ba5a4946aa3b0c468259f2e33ad6dc5<br>
+          StickBridge-Windows-source.zip: 9b9f11aa45babf1464e4d7ba46c99dd2dd9b6a4cbe64c0e627a9da8dcc846967</p>
       </details>
     </div>
   </section>
@@ -100,6 +100,7 @@
     <span>Linux files. Your Mac and PC.</span>
   </div>
 </footer>
-<!-- stickbridge-v1 windows 1.0.7 81877964 6625f37960fce77e474331473869c439b6c73e66c1e7be65c3f92d5bae0eb74a MEQCID9y9mIRx+tjT3sIPPYD8n5i0svDWS9bD1qfbYuCm9pCAiAj+tbNJ/6TR5B+d1UyYdr1QoEqAukoIUx+KbGExM5NRw== -->
+<!-- stickbridge-v1 windows 1.0.9 81941411 6632aeb4125d6a45babcd48c22656ff208da8f4a76cfe853219f1e538b82b871 MEYCIQCx0rdo+Hm3SpyvONjAWxQE6RoG5Z50rOFBbWJ4tm8j+QIhAJ68i2tXxh6T0wakO3M8yp8zvc4tqRbMehndXsWAvmkD -->
+<!-- stickbridge-v1 mac 26 10555636 d2ee8cd1a8477516bbbbf26e5487bfb30ba5a4946aa3b0c468259f2e33ad6dc5 MEUCIDfcSHeDTXYEj0glicpZbnibtNM/cziMgEbp07EMjYlzAiEAyd9RvylnLhR3UTwr4Z2iG9jN9jF7PAwltIDgERMjyQ8= -->
 </body>
 </html>
