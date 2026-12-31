@@ -19,3 +19,4 @@
 @media (max-width:980px){#download .downloads{gap:32px}}
 @media (max-width:680px){.prism-panel>.prism-body{padding:22px}}
 @media (prefers-contrast:more){.prism::before{background:var(--ink);animation:none}.prism::after{display:none}}
+.download .prism-button .prism-body{min-height:44px}
