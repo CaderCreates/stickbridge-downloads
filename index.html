@@ -59,7 +59,7 @@
               <p class="pane-title">Sources</p>
               <p class="source active">USBFINSTALL<small>ext2 &middot; USB</small></p>
               <p class="source">DEBUGPLUG<small>ext2 &middot; USB</small></p>
-              <span class="fake-button">Make install stick...</span>
+              <span class="fake-button">Make a new stick...</span>
               <p class="safe"><span class="ok" aria-hidden="true"></span>Safe to unplug</p>
             </div>
             <div class="pane center">
@@ -97,8 +97,8 @@
           <p>Drop files onto the window. StickBridge copies them onto the stick, replaces older versions and removes what you no longer need.</p>
         </article>
         <article class="card">
-          <h3>Make install stick</h3>
-          <p>Erases a stick of 8 GB or more and splits it into USBFINSTALL and DEBUGPLUG, set up the same way as a known good stick.</p>
+          <h3>Make a new stick</h3>
+          <p>Erases a stick of 8–256 GB and splits it into USBFINSTALL and DEBUGPLUG, set up the same way as a known good stick.</p>
         </article>
         <article class="card">
           <h3>Every copy checked</h3>
@@ -125,7 +125,7 @@
       <p class="eyebrow">How it works</p>
       <h2 id="how-title">Three steps from a blank stick to files on it.</h2>
       <ol class="steps">
-        <li><span class="step-no">01</span><h3>Plug in a stick</h3><p>Pick USBFINSTALL or DEBUGPLUG under Sources and click Open USB. New stick? Click Make install stick first.</p></li>
+        <li><span class="step-no">01</span><h3>Plug in a stick</h3><p>Pick USBFINSTALL or DEBUGPLUG under Sources and click Open USB. For a blank stick, choose Make a new stick. This erases it.</p></li>
         <li><span class="step-no">02</span><h3>Add your files</h3><p>Turn on Allow changes, then click Add files or drop files onto the list. Each copy is checked.</p></li>
         <li><span class="step-no">03</span><h3>Eject safely</h3><p>Click Eject USB and wait for "Safe to unplug" before you pull the stick out.</p></li>
       </ol>
@@ -139,11 +139,11 @@
       <p class="muted-copy">StickBridge is not available to the public yet. Team members: use the private download link you were sent.</p>
       <div class="downloads">
         <article class="download">
-          <div class="download-head"><h3>Mac</h3><span class="tag amber">Version 0.2.0 (28)</span></div>
+          <div class="download-head"><h3>Mac</h3><span class="tag amber">Version 0.2.0 (29)</span></div>
           <p>Apple silicon Macs (M1 or newer) with macOS 26 or later. Installs a small USB helper so StickBridge can reach the stick.</p>
         </article>
         <article class="download">
-          <div class="download-head"><h3>Windows</h3><span class="tag violet">Version 1.0.13</span></div>
+          <div class="download-head"><h3>Windows</h3><span class="tag violet">Version 1.0.14</span></div>
           <p>Windows 10 or 11, 64-bit. Works on its own, with no Ext2Fsd or other drivers needed.</p>
         </article>
       </div>
@@ -154,7 +154,7 @@
     <div class="wrap faq">
       <p class="eyebrow">Questions</p>
       <h2 id="faq-title">Good to know.</h2>
-      <details><summary>Which sticks work?</summary><p>USB sticks formatted as ext2, including sticks made with Partition Wizard. Make install stick needs a stick of 8 GB or more and erases it first.</p></details>
+      <details><summary>Which sticks work?</summary><p>USB sticks formatted as ext2, including sticks made with Partition Wizard. Make a new stick needs a stick of 8–256 GB and erases it first.</p></details>
       <details><summary>Do I still need Ext2Fsd on Windows?</summary><p>No. The Windows version of StickBridge reads and writes the stick on its own.</p></details>
       <details><summary>Can it damage my files?</summary><p>Every stick opens read-only. Changes only happen after you turn on Allow changes, and each copy is checked. Do not unplug the stick while StickBridge is working, and keep a backup of anything important.</p></details>
       <details><summary>Is any of it open source?</summary><p>StickBridge uses e2fsprogs, free software under the GNU GPL and LGPL. Its source code comes with each download. The font is <a href="assets/OFL-Azeret-Mono.txt">Azeret Mono, under the SIL Open Font License</a>.</p></details>
